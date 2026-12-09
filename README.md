@@ -7,7 +7,7 @@
 <table align="center">
   <tr>
     <td align="center" width="300">
-      <img src="assets/profile-photo.jpg" alt="Engr. Muhammad Fahad" width="270"/>
+      <img src="assets/profile-photo.jpeg" alt="Engr. Muhammad Fahad" width="270"/>
     </td>
     <td align="left" valign="middle">
       <h2>Hi, I'm Fahad 👋</h2>
