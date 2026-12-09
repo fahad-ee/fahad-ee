@@ -1,53 +1,30 @@
-<!-- ===================== HEADER BANNER ===================== -->
+<!-- ===================== HERO CARD (animated waves + ASCII portrait) ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3864,100:0076A8&height=200&section=header&text=Engr.%20Muhammad%20Fahad&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Power%20Systems%20%C2%B7%20Transmission%20and%20Utilities%20%C2%B7%20Nuclear%20Engineering&descAlignY=58&descSize=18" alt="Engr. Muhammad Fahad" width="100%"/>
+  <img src="assets/hero-card.svg" alt="Engr. Muhammad Fahad - Electrical Power Engineer, Embedded Systems, Smart Metering" width="100%"/>
 </p>
-
-<!-- ===================== HERO: PHOTO + INTRO ===================== -->
-<table align="center">
-  <tr>
-    <td align="center" width="300">
-      <img src="assets/profile-photo.jpeg" alt="Engr. Muhammad Fahad" width="270"/>
-    </td>
-    <td align="left" valign="middle">
-      <h2>Hi, I'm Fahad 👋</h2>
-      <p><b>Electrical Power Engineer</b> · PEC Registered<br>
-      Transmission &amp; Utilities · Embedded Systems</p>
-      <p>I like work that goes from a drawing or a datasheet all the way to a <b>device running in the field</b>.</p>
-      <p>📍 Islamabad, Pakistan<br>
-      🎓 BEngg. Electrical Power, UET Peshawar (PEC Washington Accord)<br>
-      📧 engrfahad114259@gmail.com</p>
-      <p>
-        <img src="https://komarev.com/ghpvc/?username=fahad-ee&label=Profile%20views&color=1F3864&style=flat-square" alt="profile views"/>
-      </p>
-    </td>
-  </tr>
-</table>
 
 <p align="center">
   <a href="https://github.com/fahad-ee/fahad-ee">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=0076A8&center=true&vCenter=true&width=720&lines=Electrical+Power+Engineer;Bare-metal+Firmware+%7C+PIC32+(MIPS32+M4K);Substation+SLDs+%7C+ETAP+%7C+Load+Flow;DLMS%2FCOSEM+Smart+Metering;Open+Source+%40+OpenSTEF+%C2%B7+Grid2Op+%C2%B7+OpenLEADR" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=0076A8&center=true&vCenter=true&width=720&lines=Electrical+Power+Engineer;Bare-metal+Firmware+%7C+PIC32+(MIPS32+M4K);Substation+SLDs+%7C+ETAP+%7C+Load+Flow;DLMS%2FCOSEM+Smart+Metering;Reactor+Simulation+%7C+OpenMC+%7C+OpenFOAM;Open+Source+%40+OpenSTEF+%C2%B7+Grid2Op+%C2%B7+OpenLEADR" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <a href="mailto:engrfahad114259@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-1F3864?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/fahad-ee"><img src="https://img.shields.io/badge/GitHub-fahad--ee-121011?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <img src="https://img.shields.io/badge/Open%20to-Remote%20Internships-0076A8?style=for-the-badge" alt="Open to remote internships"/>
 </p>
 
 ---
 
 ## 💫 About Me
 
-I'm an Electrical Power Engineer who works across two worlds: **power systems and utilities** (substation design, SLDs, protection, load flow, field work on LESCO and PESCO networks) and **embedded systems** (bare-metal firmware, PCB design, smart energy metering).
+I'm an Electrical Power Engineer (BEngg., UET Peshawar, PEC accredited Washington Accord) who works across two worlds: **power systems and utilities** (substation design, SLDs, protection, load flow, field work on LESCO and PESCO networks) and **embedded systems** (bare-metal firmware, PCB design, smart energy metering). I like work that goes from a drawing or a datasheet all the way to a device running in the field.
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
 🔧 **Currently working on**<br>
-Open source fixes for grid software (OpenSTEF, Grid2Op, OpenLEADR), bare-metal firmware for MIPS32 M4K (PIC32) through direct register manipulation, ISRs and peripheral control, plus load forecasting and fault classification projects.
+Open source fixes for grid software (OpenSTEF, Grid2Op, OpenLEADR), bare-metal firmware for MIPS32 M4K (PIC32) through direct register manipulation, ISRs and peripheral control, plus load forecasting, fault classification, nuclear and thermal-fluid simulation, and cognitive neuroscience research.
 
 🤝 **Looking to collaborate on**<br>
 Power and utilities projects (drawings, studies, documentation), open source grid and energy tools, RTOS development, low level hardware programming without HAL, and custom PCB debugging.
@@ -62,7 +39,7 @@ Remote internships and volunteer work with power, utilities and grid teams. Happ
 Advanced MIPS assembly optimizations and timing critical ISRs for hardware interfaces.
 
 📚 **Currently learning**<br>
-Grid simulation and demand response software, time series load forecasting, PIC32 architecture documentation, DMA register configuration and silicon errata mitigation.
+Grid simulation and demand response software, time series load forecasting, reactor and CFD simulation (OpenMC, OpenFOAM), PIC32 architecture documentation, DMA register configuration and silicon errata mitigation.
 
 💬 **Ask me about**<br>
 Substation SLDs, ETAP load flow, PIC/STM/AVR register programming, DLMS/COSEM smart metering, bit-banging protocols, or why 7 hours of debugging can save you from 4 minutes of reading documentation 😉
@@ -83,12 +60,14 @@ Substation SLDs, ETAP load flow, PIC/STM/AVR register programming, DLMS/COSEM sm
   <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
   <img src="https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" alt="Arduino"/>
   <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS"/>
   <br>
   <img src="https://img.shields.io/badge/ETAP-1F3864?style=for-the-badge" alt="ETAP"/>
   <img src="https://img.shields.io/badge/PSS%2FE-1F3864?style=for-the-badge" alt="PSS/E"/>
+  <img src="https://img.shields.io/badge/PSCAD-1F3864?style=for-the-badge" alt="PSCAD"/>
   <img src="https://img.shields.io/badge/AutoCAD-1F3864?style=for-the-badge" alt="AutoCAD"/>
   <img src="https://img.shields.io/badge/EPLAN-1F3864?style=for-the-badge" alt="EPLAN"/>
+  <img src="https://img.shields.io/badge/OpenMC-1F3864?style=for-the-badge" alt="OpenMC"/>
+  <img src="https://img.shields.io/badge/OpenFOAM-1F3864?style=for-the-badge" alt="OpenFOAM"/>
   <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad"/>
   <img src="https://img.shields.io/badge/Altium-1F3864?style=for-the-badge" alt="Altium"/>
 </p>
@@ -100,7 +79,9 @@ Substation SLDs, ETAP load flow, PIC/STM/AVR register programming, DLMS/COSEM sm
 
 **⚡ Power systems and utilities:** HV/MV/ELV planning and design, SLDs, substation design (11 kV / 132 kV / 500 kV), protection and control, selectivity, power system calculations and studies, load flow, load forecasting, feeder planning, generation interconnection and system expansion, transfer analysis, grounding, cable and conduit planning, arc flash evaluation (IEEE 1584, NFPA), switchgear, interlocking logic, commissioning protocols, initial energization, operation and maintenance, BOM/BOQ, technical specifications, reading datasheets, client standards, NESC, wiring regulations.
 
-**🧰 Power and design software:** ETAP, PSS/E, EasyPower, SKM, MATLAB/Simulink, AutoCAD, EPLAN, COMOS, Bentley Station, KiCad, Altium, DipTrace, Proteus, SPICE tools, MS Office.
+**🧰 Power and design software:** ETAP, PSS/E, PSCAD, EasyPower, SKM, MATLAB/Simulink, AutoCAD, EPLAN, COMOS, Bentley Station, KiCad, Altium, DipTrace, Proteus, SPICE tools, MS Office.
+
+**☢️ Nuclear and thermal-fluid simulation:** reactor simulation, OpenMC, OpenFOAM, nanofluids, modelling, system dynamics.
 
 **🔌 Embedded systems:** PIC32 (MIPS32 M4K), PIC, STM32, ARM Cortex M, NXP Kinetis/LPC, ESP32, WIZnet W5500, bare metal firmware, register level development, HAL and driver layers, FreeRTOS, bootloaders, secure OTA, firmware upgrades and extraction, MISRA-C, static analysis, low power design, edge AI, MPLAB, STM32Cube, JTAG, logic analyzer, power analyzer.
 
@@ -117,15 +98,6 @@ Substation SLDs, ETAP load flow, PIC/STM/AVR register programming, DLMS/COSEM sm
 **📜 Standards:** IEC/EN/UL/IEEE, NFPA, NESC, IEEE 1584, ABET/PEC/PE/FE.
 
 </details>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fahad-ee&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahad-ee&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</p>
 
 ---
 
@@ -211,21 +183,59 @@ Substation SLDs, ETAP load flow, PIC/STM/AVR register programming, DLMS/COSEM sm
 
 ## 🔬 Research and Publications
 
-- 📄 **Prespecified Memorization Test for Zero Shot Load Forecasting with Foundation Models** — Muhammad F., Niaz M. K., Ahad A., Arsalan A. M., Syed A. S. *Submitted to the 7th International Conference on Innovative Computing (ICIC), IEEE.*
-- 📄 **Placebo Calibrated Out of Time Evaluation of Zero Shot Foundation Models for Grid Load** — Muhammad F., Niaz M. K., Ahad A., Arsalan A. M., Syed A. S. *Submitted to the 7th International Conference on Innovative Computing (ICIC), IEEE.*
-- ✅ **Time Surface Encoded Spiking Neural Networks for Transmission Line Fault Classification on Noisy Memristive Crossbars** — Niaz M. K., Muhammad F., Ahad A. *Published in the 2nd International Conference on Evolution of Artificial Intelligence (ICEAI), HEC IJIST Y Category Journal.*
+### 📄 Publications
 
-**🧭 Ongoing research**
-- Multi component fault diagnosis in HTGR helium Brayton cycles
-- Fault localization with sparse or limited PMU coverage
-- Impact of converter current limiting and prioritization strategies on protection in IBR heavy, HVDC connected grids
-- System 1.5: familiarity gated cognition for self aware machine intelligence
+- **Prespecified Memorization Test for Zero Shot Load Forecasting with Foundation Models** — Muhammad F., Niaz M. K., Ahad A., Arsalan A. M., Syed A. S. *Submitted to the 7th International Conference on Innovative Computing (ICIC), IEEE.*
+- **Placebo Calibrated Out of Time Evaluation of Zero Shot Foundation Models for Grid Load** — Muhammad F., Niaz M. K., Ahad A., Arsalan A. M., Syed A. S. *Submitted to the 7th International Conference on Innovative Computing (ICIC), IEEE.*
+- ✅ **Time Surface Encoded Spiking Neural Networks for Transmission Line Fault Classification on Noisy Memristive Crossbars** — Niaz M. K., Muhammad F., Ahad A. *Published in the 2nd International Conference on Evolution of Artificial Intelligence (ICEAI), HEC IJIST Y Category Journal.*
 
 ---
 
-## 🚀 Projects
+## 🚀 Ongoing Research and Independent Projects
 
-**Featured repositories**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### ☢️ Nuclear and thermal-fluid
+- **Reactor simulation**
+- **OpenMC** neutron transport and reactor physics
+- **OpenFOAM** CFD
+- **Nanofluids** — stability-aware figure of merit linking aggregation kinetics to heat transfer and pumping benefit; sensitivity of Nu and PEC to property correlation choice; leakage-safe ML for nanofluid properties; deposition-aware flow boiling CHF
+- **Modelling and system dynamics**
+- Multi component fault diagnosis in HTGR helium Brayton cycles
+- Exploring: nuclear plant monitoring and anomaly detection, AI-enhanced CFD (turbulent heat flux closure)
+
+### ⚡ Power systems and grid AI
+- Fault localization with sparse or limited PMU coverage
+- Impact of converter current limiting and prioritization strategies on protection in IBR heavy, HVDC connected grids
+- Zero shot load forecasting with foundation models
+- System 1.5: familiarity gated cognition for self aware machine intelligence
+
+   </td>
+    <td width="50%" valign="top">
+
+### 🧠 Neuroscience and cognition
+- **EEG-HRV coupling** across working memory load levels (OpenNeuro ds003838), including a directional EEG-cardiac coupling analysis
+- **Cardiac phase in EEG** — benchmark of heartbeat related artifacts in task EEG, comparing raw epoch tests with template subtraction
+- **Aperiodic vs theta signature** of working memory manipulation vs retention (OpenNeuro ds003655)
+- **Capacity mirror** — interactive PsychoPy digit span study on how a capacity estimate shifts self judgment
+- **Transdiagnostic drift diffusion modelling** of the Stroop task (TCP, ds005237)
+- **Metacognitive calibration** study with AI vs human attributed feedback
+- **Forensic memory** — RT-CIT with webcam eye tracking
+- **SNN model of metacognition** and **cognitive load prediction** (MAUS)
+
+### 🔌 Embedded and hardware
+- **Smart Energy Meter with fault protection**
+- **Wireless Power Transfer based EV charging station and monitoring**
+- **DodgeGoku** (ESP32, MPU6050, FreeRTOS)
+- **Battery Management System (SoC estimation):** regression based State of Charge algorithm validated against real discharge cycles, with HC-SR04
+
+   </td>
+  </tr>
+</table>
+
+### 📦 Featured repositories
 
 <table>
   <tr>
@@ -252,18 +262,15 @@ Substation SLDs, ETAP load flow, PIC/STM/AVR register programming, DLMS/COSEM sm
   </tr>
 </table>
 
-**Independent projects**
-- **Smart Energy Meter with fault protection**
-- **Wireless Power Transfer based EV charging station and monitoring**
-- **DodgeGoku** (ESP32, MPU6050, FreeRTOS)
-- **Battery Management System (SoC estimation):** regression based State of Charge algorithm validated against real discharge cycles, with HC-SR04.
-
 ---
 
 ## 🎓 Education
 
-**BEngg. in Electrical Power Engineering** — University of Engineering and Technology (UET) Peshawar
-*Nov 2021 – Oct 2025 · CGPA 3.08/4.00 · Accredited by the Pakistan Engineering Council (PEC) Washington Accord*
+**BEngg. in Electrical Power Engineering**<br>
+🏛️ University of Engineering and Technology (UET) Peshawar<br>
+📅 Nov 2021 – Oct 2025<br>
+📊 CGPA: 3.08 / 4.00<br>
+✅ Accredited by the Pakistan Engineering Council (PEC), Washington Accord
 
 ---
 
@@ -285,7 +292,7 @@ Substation SLDs, ETAP load flow, PIC/STM/AVR register programming, DLMS/COSEM sm
 </p>
 
 <p align="center">
-  <a href="mailto:engrfahad114259@gmail.com"><img src="https://img.shields.io/badge/Let's%20Connect-engrfahad114259%40gmail.com-0076A8?style=for-the-badge&logo=gmail&logoColor=white" alt="Let's connect"/></a>
+  <a href="mailto:engrfahad114259@gmail.com"><img src="https://img.shields.io/badge/Email-engrfahad114259%40gmail.com-0076A8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0076A8,100:1F3864&height=120&section=footer" width="100%" alt="footer"/>
