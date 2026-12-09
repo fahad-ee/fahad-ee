@@ -1,6 +1,6 @@
 <!-- ===================== HEADER BANNER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3864,100:0076A8&height=200&section=header&text=Engr.%20Muhammad%20Fahad&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Power%20Systems%20%C2%B7%20Transmission%20andUtilities%20%C2%B7%20Nuclear%20Engineering&descAlignY=58&descSize=18" alt="Engr. Muhammad Fahad" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3864,100:0076A8&height=200&section=header&text=Engr.%20Muhammad%20Fahad&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Power%20Systems%20%C2%B7%20Transmission%20and%20Utilities%20%C2%B7%20Nuclear%20Engineering&descAlignY=58&descSize=18" alt="Engr. Muhammad Fahad" width="100%"/>
 </p>
 
 <!-- ===================== HERO: PHOTO + INTRO ===================== -->
