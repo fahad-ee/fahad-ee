@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/fahad-ee/fahad-ee">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=0076A8&center=true&vCenter=true&width=720&lines=Electrical+Power+Engineer;Bare-metal+Firmware+%7C+PIC32+(MIPS32+M4K);Substation+SLDs+%7C+ETAP+%7C+Load+Flow;DLMS%2FCOSEM+Smart+Metering;Reactor+Simulation+%7C+OpenMC+%7C+OpenFOAM;Open+Source+%40+OpenSTEF+%C2%B7+Grid2Op+%C2%B7+OpenLEADR" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=0076A8&center=true&vCenter=true&width=720&lines=Power+Systems+Engineer;Transmission+%26+Utilities;Nuclear+Systems+%7C+Reactor+Simulation;OpenMC+%7C+OpenFOAM+%7C+Nanofluids;Substation+SLDs+%7C+ETAP+%7C+Load+Flow;Open+Source+%40+OpenSTEF+%C2%B7+Grid2Op+%C2%B7+OpenLEADR;Embedded+Firmware+(side+hobby)" alt="Typing SVG" />
   </a>
 </p>
 
@@ -17,17 +17,17 @@
 
 ## 💫 About Me
 
-I'm an Electrical Power Engineer (BEngg., UET Peshawar, PEC accredited Washington Accord) who works across two worlds: **power systems and utilities** (substation design, SLDs, protection, load flow, field work on LESCO and PESCO networks) and **embedded systems** (bare-metal firmware, PCB design, smart energy metering). I like work that goes from a drawing or a datasheet all the way to a device running in the field.
+I'm an Electrical Power Engineer (BEngg., UET Peshawar, PEC accredited Washington Accord) focused on **power systems, transmission and utilities** (substation design, SLDs, protection, load flow, field work on LESCO and PESCO networks) and **nuclear systems** (reactor simulation with OpenMC, thermal-fluid modelling with OpenFOAM, nanofluids, HTGR fault diagnosis, system dynamics). Embedded systems (bare-metal firmware, PCB design, smart energy metering) is my side hobby. I like work that goes from a drawing or a datasheet all the way to a system running in the field.
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
 🔧 **Currently working on**<br>
-Open source fixes for grid software (OpenSTEF, Grid2Op, OpenLEADR), bare-metal firmware for MIPS32 M4K (PIC32) through direct register manipulation, ISRs and peripheral control, plus load forecasting, fault classification, nuclear and thermal-fluid simulation, and cognitive neuroscience research.
+Reactor simulation and thermal-fluid modelling (OpenMC, OpenFOAM, nanofluids), open source fixes for grid software (OpenSTEF, Grid2Op, OpenLEADR), load forecasting and fault classification, and cognitive neuroscience research. On the side: bare-metal PIC32 firmware.
 
 🤝 **Looking to collaborate on**<br>
-Power and utilities projects (drawings, studies, documentation), open source grid and energy tools, RTOS development, low level hardware programming without HAL, and custom PCB debugging.
+Power and utilities projects (drawings, studies, documentation), nuclear and reactor simulation, thermal-fluid and CFD modelling, and open source grid and energy tools.
 
 🌍 **Open to**<br>
 Remote internships and volunteer work with power, utilities and grid teams. Happy to take on daily engineering tasks such as SLDs and drawings in AutoCAD or EPLAN, ETAP studies, data sheets, reports and weekly updates, so senior engineers can focus on the main work.
@@ -36,13 +36,13 @@ Remote internships and volunteer work with power, utilities and grid teams. Happ
     <td width="50%" valign="top">
 
 🆘 **Looking for help with**<br>
-Advanced MIPS assembly optimizations and timing critical ISRs for hardware interfaces.
+Reactor physics and neutronics modelling workflows, plus (as a side hobby) MIPS assembly optimizations and timing critical ISRs.
 
 📚 **Currently learning**<br>
-Grid simulation and demand response software, time series load forecasting, reactor and CFD simulation (OpenMC, OpenFOAM), PIC32 architecture documentation, DMA register configuration and silicon errata mitigation.
+Reactor and CFD simulation (OpenMC, OpenFOAM), system dynamics, grid simulation and demand response software, and time series load forecasting.
 
 💬 **Ask me about**<br>
-Substation SLDs, ETAP load flow, PIC/STM/AVR register programming, DLMS/COSEM smart metering, bit-banging protocols, or why 7 hours of debugging can save you from 4 minutes of reading documentation 😉
+Substation SLDs, ETAP load flow, reactor simulation, OpenMC and OpenFOAM, DLMS/COSEM smart metering, bare-metal register programming, or why 7 hours of debugging can save you from 4 minutes of reading documentation 😉
 
    </td>
   </tr>
@@ -53,21 +53,27 @@ Substation SLDs, ETAP load flow, PIC/STM/AVR register programming, DLMS/COSEM sm
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/MATLAB-Simulink-0076A8?style=for-the-badge" alt="MATLAB"/>
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
-  <img src="https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" alt="Arduino"/>
-  <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <br>
   <img src="https://img.shields.io/badge/ETAP-1F3864?style=for-the-badge" alt="ETAP"/>
-  <img src="https://img.shields.io/badge/PSS%2FE-1F3864?style=for-the-badge" alt="PSS/E"/>
+  <img src="https://img.shields.io/badge/PSS%2FE-1F3864?style=for-the-badge" alt="PSS%2FE"/>
   <img src="https://img.shields.io/badge/PSCAD-1F3864?style=for-the-badge" alt="PSCAD"/>
   <img src="https://img.shields.io/badge/AutoCAD-1F3864?style=for-the-badge" alt="AutoCAD"/>
   <img src="https://img.shields.io/badge/EPLAN-1F3864?style=for-the-badge" alt="EPLAN"/>
-  <img src="https://img.shields.io/badge/OpenMC-1F3864?style=for-the-badge" alt="OpenMC"/>
-  <img src="https://img.shields.io/badge/OpenFOAM-1F3864?style=for-the-badge" alt="OpenFOAM"/>
+  <img src="https://img.shields.io/badge/MATLAB-Simulink-0076A8?style=for-the-badge" alt="MATLAB-Simulink"/>
+  <br>
+  <img src="https://img.shields.io/badge/OpenMC-B03A2E?style=for-the-badge" alt="OpenMC"/>
+  <img src="https://img.shields.io/badge/OpenFOAM-B03A2E?style=for-the-badge" alt="OpenFOAM"/>
+  <img src="https://img.shields.io/badge/Reactor_Simulation-B03A2E?style=for-the-badge" alt="Reactor_Simulation"/>
+  <img src="https://img.shields.io/badge/Nanofluids-B03A2E?style=for-the-badge" alt="Nanofluids"/>
+  <img src="https://img.shields.io/badge/System_Dynamics-B03A2E?style=for-the-badge" alt="System_Dynamics"/>
+  <img src="https://img.shields.io/badge/CFD-B03A2E?style=for-the-badge" alt="CFD"/>
+  <br>
+  <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="python"/>
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
+  <img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <br>
+  <img src="https://img.shields.io/badge/Embedded_(side_hobby)-555555?style=for-the-badge" alt="Embedded_(side_hobby)"/>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" alt="Arduino"/>
   <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad"/>
   <img src="https://img.shields.io/badge/Altium-1F3864?style=for-the-badge" alt="Altium"/>
 </p>
@@ -81,9 +87,9 @@ Substation SLDs, ETAP load flow, PIC/STM/AVR register programming, DLMS/COSEM sm
 
 **🧰 Power and design software:** ETAP, PSS/E, PSCAD, EasyPower, SKM, MATLAB/Simulink, AutoCAD, EPLAN, COMOS, Bentley Station, KiCad, Altium, DipTrace, Proteus, SPICE tools, MS Office.
 
-**☢️ Nuclear and thermal-fluid simulation:** reactor simulation, OpenMC, OpenFOAM, nanofluids, modelling, system dynamics.
+**☢️ Nuclear and thermal-fluid simulation:** reactor simulation, neutronics and Monte Carlo transport (OpenMC), CFD (OpenFOAM), nanofluids and heat transfer, HTGR helium Brayton cycle fault diagnosis, nuclear plant monitoring and anomaly detection, modelling, system dynamics.
 
-**🔌 Embedded systems:** PIC32 (MIPS32 M4K), PIC, STM32, ARM Cortex M, NXP Kinetis/LPC, ESP32, WIZnet W5500, bare metal firmware, register level development, HAL and driver layers, FreeRTOS, bootloaders, secure OTA, firmware upgrades and extraction, MISRA-C, static analysis, low power design, edge AI, MPLAB, STM32Cube, JTAG, logic analyzer, power analyzer.
+**🔌 Embedded systems (side hobby):** PIC32 (MIPS32 M4K), PIC, STM32, ARM Cortex M, NXP Kinetis/LPC, ESP32, WIZnet W5500, bare metal firmware, register level development, HAL and driver layers, FreeRTOS, bootloaders, secure OTA, firmware upgrades and extraction, MISRA-C, static analysis, low power design, edge AI, MPLAB, STM32Cube, JTAG, logic analyzer, power analyzer.
 
 **📡 Communication and protocols:** DLMS/COSEM, Modbus RTU, RS485, RS232, UART, I2C, SPI, CAN, USB, Ethernet, TCP/IP, WebSocket, MQTT, BLE, Wi-Fi, LTE, mesh networks, CC1101, OpenADR 2.0b, SSL.
 
