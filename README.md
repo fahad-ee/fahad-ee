@@ -222,7 +222,7 @@ Other projects: smart energy meter with fault protection, wireless power transfe
 ### Publications
 - **Prespecified Memorization Test for Zero Shot Load Forecasting with Foundation Models** — Muhammad F., Niaz M. K., Ahad A., Arsalan A. M., Syed A. S. *Submitted to the 7th International Conference on Innovative Computing (ICIC), IEEE.*
 - **Placebo Calibrated Out of Time Evaluation of Zero Shot Foundation Models for Grid Load** — Muhammad F., Niaz M. K., Ahad A., Arsalan A. M., Syed A. S. *Submitted to the 7th International Conference on Innovative Computing (ICIC), IEEE.*
-- ✅ **Time Surface Encoded Spiking Neural Networks for Transmission Line Fault Classification on Noisy Memristive Crossbars** — Niaz M. K., Muhammad F., Ahad A. *Published in the 2nd International Conference on Evolution of Artificial Intelligence (ICEAI), HEC IJIST Y Category Journal.*
+- **Time Surface Encoded Spiking Neural Networks for Transmission Line Fault Classification on Noisy Memristive Crossbars** — Niaz M. K., Muhammad F., Ahad A. *Published in the 2nd International Conference on Evolution of Artificial Intelligence (ICEAI), HEC IJIST Y Category Journal.*
 
 ---
 
