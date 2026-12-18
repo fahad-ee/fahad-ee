@@ -17,7 +17,7 @@
 
 ## About Me
 
-I'm an Electrical and Embedded Systems Engineer (BEngg., UET Peshawar, PEC accredited, Washington Accord) and an MS Electrical Engineering student at **PIEAS** (self-financed, since Nov 2026).
+I'm an Electrical and Embedded Systems Engineer (BEngg., UET Peshawar, PEC accredited, Washington Accord) and currently doing my Masters in Electrical Engineering from **PIEAS**.
 
 I write **bare-metal embedded C**, test the hardware it runs on, and take it into the field. At CISNR I wrote PIC32 firmware for a smart energy meter, tested 200+ devices, and commissioned 155 monitoring devices on live networks. On the research side I work on **nuclear systems** (HTGR fault diagnosis, reactor simulation with OpenMC and OpenFOAM).
 
@@ -220,14 +220,15 @@ Other projects: smart energy meter with fault protection, wireless power transfe
 - Zero shot load forecasting with foundation models
 
 ### Publications
-- **Time Surface Encoded Spiking Neural Networks for Transmission Line Fault Classification on Noisy Memristive Crossbars**: Niaz M. K., Muhammad F., Ahad A. *Published in the 2nd International Conference on Evolution of Artificial Intelligence (ICEAI), HEC IJIST Y Category Journal.*
-- Two papers on zero shot load forecasting submitted to the 7th International Conference on Innovative Computing (ICIC), IEEE.
+- **Prespecified Memorization Test for Zero Shot Load Forecasting with Foundation Models** — Muhammad F., Niaz M. K., Ahad A., Arsalan A. M., Syed A. S. *Submitted to the 7th International Conference on Innovative Computing (ICIC), IEEE.*
+- **Placebo Calibrated Out of Time Evaluation of Zero Shot Foundation Models for Grid Load** — Muhammad F., Niaz M. K., Ahad A., Arsalan A. M., Syed A. S. *Submitted to the 7th International Conference on Innovative Computing (ICIC), IEEE.*
+- ✅ **Time Surface Encoded Spiking Neural Networks for Transmission Line Fault Classification on Noisy Memristive Crossbars** — Niaz M. K., Muhammad F., Ahad A. *Published in the 2nd International Conference on Evolution of Artificial Intelligence (ICEAI), HEC IJIST Y Category Journal.*
 
 ---
 
 ## Education
 
-**MS Electrical Engineering**, Pakistan Institute of Engineering and Applied Sciences (PIEAS), Islamabad (self-financed). Nov 2026 – present.
+**MS Electrical Engineering**, Pakistan Institute of Engineering and Applied Sciences (PIEAS), Islamabad. Nov 2026 – present.
 
 **BEngg. in Electrical Power Engineering**, University of Engineering and Technology (UET) Peshawar. Nov 2021 – Oct 2025. CGPA 3.08 / 4.00. Accredited by the Pakistan Engineering Council (PEC), Washington Accord.
 
