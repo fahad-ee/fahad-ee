@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/fahad-ee/fahad-ee">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=0076A8&center=true&vCenter=true&width=760&lines=Embedded+Systems+Engineer;Bare-Metal+C+%7C+PIC32+%7C+STM32+%7C+ESP32;Field-Deployed+Hardware+%26+Firmware;Open+to+Defense+%26+Uncrewed+Systems+Engineering;Nuclear+Systems+%7C+HTGR+%7C+OpenMC+%7C+OpenFOAM;Open+Source+%40+OpenSTEF+%C2%B7+Grid2Op+%C2%B7+OpenLEADR" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=0076A8&center=true&vCenter=true&width=760&lines=Embedded+Systems+Engineer;Bare-Metal+C+%7C+PIC32+%7C+STM32+%7C+ESP32;Field-Deployed+Hardware+%26+Firmware;Defense+%26+Uncrewed+Systems+Engineering;Nuclear+Systems+%7C+HTGR+%7C+OpenMC+%7C+OpenFOAM;Open+Source+%40+OpenSTEF+%C2%B7+Grid2Op+%C2%B7+OpenLEADR" alt="Typing SVG" />
   </a>
 </p>
 
